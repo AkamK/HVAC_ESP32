@@ -15,8 +15,8 @@ Adafruit_AHTX0 aht;
 // ==== WiFi & API ====
 const char* ssid = "BitHacks";
 const char* password = "BitHacks2025!";
-const String GEMINI_API_KEY = "AIzaSyBLZeoGdcUpHobGo2BJsSvNFy7UWmPxK9E";
-const String WEATHER_API_KEY = "5d92be182d9bc655556e2e036ec42bb5";
+const String GEMINI_API_KEY = "";
+const String WEATHER_API_KEY = "";
 const String MURF_API_KEY = "YOUR_MURF_API_KEY"; // Add your Murf API key here
 const char* geminiHost = "generativelanguage.googleapis.com";
 const char* weatherHost = "api.openweathermap.org";
